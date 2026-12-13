@@ -1,95 +1,117 @@
-Hi 👋, I'm Yuva Priya
-🚀 Artificial Intelligence & Machine Learning Engineer
-👩‍💻 About Me
-I am an AI & Machine Learning Engineer passionate about building intelligent applications, developing predictive models, and transforming data into meaningful insights.
-Currently, I am pursuing my M.Tech in Artificial Intelligence, Machine Learning and Data Science at the Indian Institute of Information Technology Kottayam (IIIT Kottayam) while expanding my knowledge of advanced AI techniques and real-world applications.
 
-* 💼 Profession: AI & ML Engineer
-* 🎓 Postgraduate Studies: M.Tech in AI, ML & Data Science — IIIT Kottayam
-* 🎓 Undergraduate Degree: B.Tech in Artificial Intelligence and Data Science
-* 🤖 Technical Interests: AI & Machine Learning , Data Analytics , Data Science , Deep Learning
-* 📊 Data Expertise: Data Analysis, EDA & Data Visualization
-* 🚀 Goal: Building scalable, practical AI-powered products
-* 🤝 Collaboration: Open to AI/ML and Data Science projects
-* 📧 Email: yuvapriyasankar632@gmail.com
+# Hi 👋, I'm Yuva Priya
 
-🎓 Education
-Indian Institute of Information Technology Kottayam (IIIT Kottayam)
-M.Tech — Artificial Intelligence, Machine Learning and Data Science
-Currently Pursuing ( 2026 - 2028 )
-B.Tech — Artificial Intelligence and Data Science
-SNS College of Engineering
-Graduated ( 2024 )
-🧠 AI & ML Expertise
+### Artificial Intelligence & Machine Learning Engineer
 
-* Machine Learning Algorithms (Regression, Classification, Clustering)
-* Model Evaluation & Optimization
-* Feature Engineering
-* Data Preprocessing & Visualization
-* Model Deployment Basics
+**Building practical AI solutions through machine learning, data science, and application development.**
 
-🧠 Technical Skills
-Programming Languages
+</div>
 
-* Python
-* SQL
+---
 
-Data Science & Analytics
+## 👩‍💻 About Me
 
-* Pandas and NumPy
-* Data Cleaning and Preprocessing
-* Exploratory Data Analysis (EDA)
-* Statistical Analysis
-* Data Visualization using Matplotlib and Plotly
-* Data Interpretation and Insights
+I am an **AI & Machine Learning Engineer** passionate about building intelligent applications, developing predictive models, and transforming raw data into meaningful insights.
 
-Machine Learning & Artificial Intelligence
+I am currently pursuing an **M.Tech in Artificial Intelligence, Machine Learning and Data Science** at the **Indian Institute of Information Technology Kottayam (IIIT Kottayam)** while strengthening my knowledge of advanced AI techniques and real-world applications.
 
-* Supervised and Unsupervised Learning
-* Regression and Classification
-* Clustering Algorithms
-* Feature Engineering
-* Model Evaluation and Optimization
-* Predictive Modeling
-* Deep Learning Fundamentals
-* Generative AI and Large Language Models (LLMs)
+- 💼 **Profession:** AI & ML Engineer
+- 🎓 **Postgraduate Studies:** M.Tech in AI, ML & Data Science — IIIT Kottayam
+- 🎓 **Undergraduate Degree:** B.Tech in Artificial Intelligence and Data Science
+- 🤖 **Technical Interests:** Artificial Intelligence, Machine Learning, Data Analytics, Data Science, and Deep Learning
+- 📊 **Data Expertise:** Data Analysis, Exploratory Data Analysis (EDA), and Data Visualization
+- 🚀 **Goal:** Building scalable, practical AI-powered products
+- 🤝 **Collaboration:** Open to AI/ML and Data Science projects
+- 📧 **Email:** [yuvapriyasankar632@gmail.com](mailto:yuvapriyasankar632@gmail.com)
 
-Frameworks & Libraries
+## 🎓 Education
 
-* Scikit-learn
-* TensorFlow and Keras
-* Pandas and NumPy
-* Django and Django REST Framework
+### Indian Institute of Information Technology Kottayam (IIIT Kottayam)
+**M.Tech — Artificial Intelligence, Machine Learning and Data Science**  
+Currently Pursuing | 2026–2028
 
-Tools & Platforms
+### SNS College of Engineering
+**B.Tech — Artificial Intelligence and Data Science**  
+Graduated | 2024
 
-* Git and GitHub
-* Jupyter Notebook
-* Visual Studio Code
-* REST API Integration
-* Machine Learning Model Deployment
+## 🧠 AI & Machine Learning Expertise
 
-🚀 Projects & Development
-I focus on building practical solutions that combine machine learning, data analysis, and application development.
-Areas of Work
+- Machine Learning Algorithms: Regression, Classification, and Clustering
+- Model Evaluation and Optimization
+- Feature Engineering
+- Data Preprocessing and Visualization
+- Predictive Modeling
+- Fundamentals of Model Deployment
 
-* 🤖 Machine Learning: Predictive analytics, classification, and regression models.
-* 📊 Data Science: Data preprocessing, exploratory analysis, and visualization.
-* 🎬 AI-Powered Applications: Developing AI-based video generation and intelligent application features.
-* 🌐 Model Integration: Integrating ML models with web applications and REST APIs.
-* 🧠 Generative AI: Exploring LLMs and AI-powered content generation.
+## 🛠️ Technical Skills
 
-Explore my repositories for source code, implementations, and project development:
-  
-🎯 Current Learning Focus
+### Programming Languages
+- Python
+- SQL
 
-* Advanced Machine Learning and Deep Learning
-* Large Language Models (LLMs)
-* Generative AI Applications
-* Model Optimization and Deployment
-* MLOps Fundamentals
-* Scalable AI Product Development
+### Data Science & Analytics
+- Pandas and NumPy
+- Data Cleaning and Preprocessing
+- Exploratory Data Analysis (EDA)
+- Statistical Analysis
+- Data Visualization with Matplotlib and Plotly
+- Data Interpretation and Insight Generation
 
-🌐 Connect with Me
+### Machine Learning & Artificial Intelligence
+- Supervised and Unsupervised Learning
+- Regression and Classification
+- Clustering Algorithms
+- Feature Engineering
+- Model Evaluation and Optimization
+- Predictive Modeling
+- Deep Learning Fundamentals
+- Generative AI and Large Language Models (LLMs)
 
-⭐ Turning Data into Intelligent Decisions " give me attractive animation on ai give me readme file "
+### Frameworks & Libraries
+- Scikit-learn
+- TensorFlow and Keras
+- Pandas and NumPy
+- Django and Django REST Framework
+
+### Tools & Platforms
+- Git and GitHub
+- Jupyter Notebook
+- Visual Studio Code
+- REST API Integration
+- Machine Learning Model Deployment
+
+## 🚀 Projects & Development
+
+I focus on developing practical solutions that bring together machine learning, data analysis, and application development.
+
+### Areas of Work
+
+- 🤖 **Machine Learning:** Predictive analytics, classification, and regression models.
+- 📊 **Data Science:** Data preprocessing, exploratory analysis, and data visualization.
+- 🎬 **AI-Powered Applications:** Development of AI-based video generation and intelligent application features.
+- 🌐 **Model Integration:** Integrating machine learning models into web applications and REST APIs.
+- 🧠 **Generative AI:** Exploring LLMs and AI-powered content generation.
+
+Explore my GitHub repositories for source code, implementations, and project development.
+
+## 🎯 Current Learning Focus
+
+- Advanced Machine Learning and Deep Learning
+- Large Language Models (LLMs)
+- Generative AI Applications
+- Model Optimization and Deployment
+- MLOps Fundamentals
+- Scalable AI Product Development
+
+## 🌐 Connect with Me
+
+- **Email:** [yuvapriyasankar632@gmail.com](mailto:yuvapriyasankar632@gmail.com)
+- **LinkedIn:** [linkedin.com/in/yuvapriya-s](https://www.linkedin.com/in/yuvapriya-s/)
+- **GitHub:** [github.com/Yuvapriya632](https://github.com/Yuvapriya632)
+- **Kaggle:** [kaggle.com/yuvashrisankar](https://www.kaggle.com/yuvashrisankar)
+
+---
+
+<div align="center">
+
+**⭐ Turning Data into Intelligent Decisions**
