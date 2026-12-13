@@ -103,14 +103,26 @@ Explore my GitHub repositories for source code, implementations, and project dev
 - MLOps Fundamentals
 - Scalable AI Product Development
 
-## 🌐 Connect with Me
 
-- **Email:** [yuvapriyasankar632@gmail.com](mailto:yuvapriyasankar632@gmail.com)
-- **LinkedIn:** [linkedin.com/in/yuvapriya-s](https://www.linkedin.com/in/yuvapriya-s/)
-- **GitHub:** [github.com/Yuvapriya632](https://github.com/Yuvapriya632)
-- **Kaggle:** [kaggle.com/yuvashrisankar](https://www.kaggle.com/yuvashrisankar)
+## 🌐 Connect With Me
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/yuvapriya-s" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="45" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Yuvapriya632" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="45" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:yuvapriyasankar632@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" width="45" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.kaggle.com/yuvashrisankar" target="_blank">
+    <img src="https://cdn.simpleicons.org/kaggle/20BEFF" alt="Kaggle" width="45" />
+  </a>
+</p>
 
 <div align="center">
 
